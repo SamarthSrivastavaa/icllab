@@ -1,0 +1,4 @@
+,papers (values),median,IQR low,IQR high
+Incubation period (days),26.0,6.0,4.225,6.925
+Serial interval (days),12.0,4.8,4.3075,5.85
+R0,53.0,2.4,2.0,3.11

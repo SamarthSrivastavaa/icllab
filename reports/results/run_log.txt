@@ -1,0 +1,36 @@
+1/4  Loading data
+
+     40 urban regions, 1022 days
+
+2/4  Mining CORD-19 abstracts
+
+     2,333 COVID-19 abstracts -> {'incubation': 6.0, 'serial': 4.8, 'r0': 2.4}
+
+3/4  Rolling-origin backtest
+
+
+
+4/4  Summarising
+
+
+
+              MAE_per_100k  median_MAE_per_100k  mean_log_err  median_log_err  skill_vs_naive
+
+model                                                                                        
+
+Naive               18.355                5.865         0.468           0.322           0.000
+
+ARIMA               26.920                5.009         0.451           0.290           0.038
+
+SEIR                51.531                6.570         0.659           0.435          -0.408
+
+GBM (pooled)        14.486                4.291         0.386           0.256           0.175
+
+Ensemble            16.595                4.867         0.414           0.274           0.116
+
+
+
+80% interval coverage: 68.8%
+
+Outputs written to C:\Users\HP\OneDrive\Desktop\lab\covid_forecast\reports
+
